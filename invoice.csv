@@ -1,0 +1,23 @@
+Invoice Number,INV-2025-03847,,,,
+Supplier,FreshCo Wholesale Ltd,,,,
+Buyer,Northgate Catering Group,,,,
+Invoice Date,14 March 2025,,,,
+Due Date,13 April 2025,,,,
+,,,,,
+Item Code,Product Description,Unit,Qty,Unit Price (GBP),Line Total (GBP)
+FRH-001,"Chicken Breast, Boneless (frozen)",kg,200,4.85,970
+FRH-002,Beef Mince 20% fat,kg,150,5.23,784.5
+FRH-003,"Salmon Fillet, Atlantic (fresh)",kg,80,12.4,992
+FRH-004,"Cheddar Cheese, Mature (block)",kg,60,6.75,405
+FRH-005,"Butter, Unsalted (25kg block)",each,10,98,980
+FRH-006,"Whole Milk, Pasteurised",litre,500,0.68,340
+FRH-007,Double Cream (1L),each,120,2.1,252
+FRH-008,"Olive Oil, Extra Virgin (5L)",each,40,15.8,632
+FRH-009,Tomato Passata (500g),each,300,0.89,267
+FRH-010,Basmati Rice (25kg sack),each,25,28.5,712.5
+FRH-011,Plain Flour (16kg sack),each,30,11.3,339
+FRH-012,"Free Range Eggs, Large (360 tray)",each,15,62,930
+,,,,,
+,,,,Subtotal (ex VAT),7604
+,,,,VAT (20%),1520.8
+,,,,Total Due,9124.8

@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Script output (sample is committed separately as discrepancies.json if you choose)
+# discrepancies.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,181 @@
+{
+  "metadata": {
+    "contract_reference": "QNT-2024-089",
+    "supplier": "FreshCo Wholesale Ltd",
+    "buyer": "Northgate Catering Group",
+    "invoice_number": "INV-2025-03847",
+    "invoice_date": "2025-03-14",
+    "variance_threshold_pct": 0.5,
+    "flag_rule": "FAIL = invoiced price exceeds contracted price by more than the threshold (overcharge only).",
+    "generated_at": "2026-06-18T01:35:33+01:00"
+  },
+  "summary": {
+    "line_items": 12,
+    "passed": 9,
+    "failed": 3,
+    "review": 0,
+    "overcharged_lines": 3,
+    "undercharged_lines": 0,
+    "exact_match_lines": 9,
+    "total_overcharge_gbp_ex_vat": 101.5,
+    "total_undercharge_gbp_ex_vat": 0.0,
+    "net_price_difference_gbp_ex_vat": 101.5
+  },
+  "consistency_checks": {
+    "contract_items_not_on_invoice": [],
+    "invoice_items_not_in_contract": [],
+    "party_warnings": null
+  },
+  "line_items": [
+    {
+      "item_code": "FRH-001",
+      "item_name": "Chicken Breast, Boneless (frozen)",
+      "unit": "kg",
+      "qty": 200.0,
+      "contracted_price": 4.85,
+      "invoiced_price": 4.85,
+      "variance_pct": 0.0,
+      "direction": "MATCH",
+      "flag": "PASS",
+      "notes": null
+    },
+    {
+      "item_code": "FRH-002",
+      "item_name": "Beef Mince 20% fat",
+      "unit": "kg",
+      "qty": 150.0,
+      "contracted_price": 5.1,
+      "invoiced_price": 5.23,
+      "variance_pct": 2.55,
+      "direction": "OVERCHARGE",
+      "flag": "FAIL",
+      "notes": null
+    },
+    {
+      "item_code": "FRH-003",
+      "item_name": "Salmon Fillet, Atlantic (fresh)",
+      "unit": "kg",
+      "qty": 80.0,
+      "contracted_price": 12.4,
+      "invoiced_price": 12.4,
+      "variance_pct": 0.0,
+      "direction": "MATCH",
+      "flag": "PASS",
+      "notes": null
+    },
+    {
+      "item_code": "FRH-004",
+      "item_name": "Cheddar Cheese, Mature (block)",
+      "unit": "kg",
+      "qty": 60.0,
+      "contracted_price": 6.75,
+      "invoiced_price": 6.75,
+      "variance_pct": 0.0,
+      "direction": "MATCH",
+      "flag": "PASS",
+      "notes": null
+    },
+    {
+      "item_code": "FRH-005",
+      "item_name": "Butter, Unsalted (25kg block)",
+      "unit": "each",
+      "qty": 10.0,
+      "contracted_price": 98.0,
+      "invoiced_price": 98.0,
+      "variance_pct": 0.0,
+      "direction": "MATCH",
+      "flag": "PASS",
+      "notes": null
+    },
+    {
+      "item_code": "FRH-006",
+      "item_name": "Whole Milk, Pasteurised",
+      "unit": "litre",
+      "qty": 500.0,
+      "contracted_price": 0.68,
+      "invoiced_price": 0.68,
+      "variance_pct": 0.0,
+      "direction": "MATCH",
+      "flag": "PASS",
+      "notes": null
+    },
+    {
+      "item_code": "FRH-007",
+      "item_name": "Double Cream (1L)",
+      "unit": "each",
+      "qty": 120.0,
+      "contracted_price": 1.95,
+      "invoiced_price": 2.1,
+      "variance_pct": 7.69,
+      "direction": "OVERCHARGE",
+      "flag": "FAIL",
+      "notes": null
+    },
+    {
+      "item_code": "FRH-008",
+      "item_name": "Olive Oil, Extra Virgin (5L)",
+      "unit": "each",
+      "qty": 40.0,
+      "contracted_price": 14.2,
+      "invoiced_price": 15.8,
+      "variance_pct": 11.27,
+      "direction": "OVERCHARGE",
+      "flag": "FAIL",
+      "notes": [
+        "Footnote override applied: GBP 14.20 effective 2025-03-01; invoice dated 2025-03-14 is on/after it. (Consistent with table value.)"
+      ]
+    },
+    {
+      "item_code": "FRH-009",
+      "item_name": "Tomato Passata (500g)",
+      "unit": "each",
+      "qty": 300.0,
+      "contracted_price": 0.89,
+      "invoiced_price": 0.89,
+      "variance_pct": 0.0,
+      "direction": "MATCH",
+      "flag": "PASS",
+      "notes": null
+    },
+    {
+      "item_code": "FRH-010",
+      "item_name": "Basmati Rice (25kg sack)",
+      "unit": "each",
+      "qty": 25.0,
+      "contracted_price": 28.5,
+      "invoiced_price": 28.5,
+      "variance_pct": 0.0,
+      "direction": "MATCH",
+      "flag": "PASS",
+      "notes": null
+    },
+    {
+      "item_code": "FRH-011",
+      "item_name": "Plain Flour (16kg sack)",
+      "unit": "each",
+      "qty": 30.0,
+      "contracted_price": 11.3,
+      "invoiced_price": 11.3,
+      "variance_pct": 0.0,
+      "direction": "MATCH",
+      "flag": "PASS",
+      "notes": null
+    },
+    {
+      "item_code": "FRH-012",
+      "item_name": "Free Range Eggs, Large (360 tray)",
+      "unit": "each",
+      "qty": 15.0,
+      "contracted_price": 62.0,
+      "invoiced_price": 62.0,
+      "variance_pct": 0.0,
+      "direction": "MATCH",
+      "flag": "PASS",
+      "notes": null
+    }
+  ],
+  "llm_crosscheck": {
+    "performed": false,
+    "reason": "API call failed: HTTP Error 403: Forbidden"
+  }
+}
